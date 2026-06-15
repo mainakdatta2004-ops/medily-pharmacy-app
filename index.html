@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medily - Premium Mobile Pharmacy App Mockup</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background with Blur -->
+  <div class="clinic-background"></div>
+  <div class="clinic-overlay"></div>
+
+  <!-- Main Grid Container -->
+  <div class="container">
+    
+    <!-- Left Panel: Marketing and Feature Explorer -->
+    <header class="brand-panel">
+      <div class="logo-wrapper">
+        <div class="logo-icon">
+          <i data-lucide="activity" class="medily-logo-icon"></i>
+        </div>
+        <span class="logo-text">Medily</span>
+        <span class="badge">Premium Portal</span>
+      </div>
+
+      <div class="hero-content">
+        <h1>Your Premium <br><span class="gradient-text">Digital Pharmacy</span></h1>
+        <p class="subtitle">Experience pharmacy care elevated to a new level. Upload prescriptions, coordinate refills, and consult licensed pharmacists 24/7—directly from an interface designed for wellness.</p>
+        
+        <!-- Interactive Tooltips/Prompts -->
+        <div class="interactive-prompt">
+          <i data-lucide="sparkles" class="prompt-icon"></i>
+          <span><strong>Move your mouse over the phone</strong> to rotate it in 3D space and test live features.</span>
+        </div>
+
+        <!-- App Features List -->
+        <div class="features-list">
+          <div class="feature-item active" data-target-tab="home">
+            <div class="feature-icon"><i data-lucide="layout-grid"></i></div>
+            <div class="feature-info">
+              <h3>Personalized Dashboard & Pill Tracker</h3>
+              <p>Log daily pill intakes with the interactive adherence ring. Track medications and due dates.</p>
+            </div>
+          </div>
+          
+          <div class="feature-item" data-target-tab="upload">
+            <div class="feature-icon"><i data-lucide="file-up"></i></div>
+            <div class="feature-info">
+              <h3>Prescription Upload</h3>
+              <p>Drag and drop a scan or photo of your prescription. Our automated verification system processes it in seconds.</p>
+            </div>
+          </div>
+
+          <div class="feature-item" data-target-tab="refills">
+            <div class="feature-icon"><i data-lucide="refresh-cw"></i></div>
+            <div class="feature-info">
+              <h3>Smart Refill Tracking</h3>
+              <p>Request refills in one click and track progress from pharmacist review to final delivery right to your door.</p>
+            </div>
+          </div>
+
+          <div class="feature-item" data-target-tab="chat">
+            <div class="feature-icon"><i data-lucide="message-square"></i></div>
+            <div class="feature-info">
+              <h3>24/7 Pharmacist Chat</h3>
+              <p>Direct communication line with licensed pharmacists. Use quick prompts for dosage advice and side effects.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Download Buttons Mockup -->
+        <div class="download-buttons">
+          <a href="#" class="store-button">
+            <i data-lucide="play" class="store-icon"></i>
+            <div class="store-text">
+              <span class="store-sub">Download on the</span>
+              <span class="store-main">Google Play</span>
+            </div>
+          </a>
+          <a href="#" class="store-button">
+            <i data-lucide="apple" class="store-icon"></i>
+            <div class="store-text">
+              <span class="store-sub">Download on the</span>
+              <span class="store-main">App Store</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Info -->
+      <footer class="portal-footer">
+        <p>© 2026 Medily Health Inc. Certified Pharmacy Platform.</p>
+      </footer>
+    </header>
+
+    <!-- Right Panel: Interactive Phone Mockup -->
+    <main class="preview-panel" id="phone-3d-scene">
+      <div class="smartphone-frame" id="phone-3d-frame">
+        <div class="phone-reflection"></div>
+        <div class="phone-dynamic-island" id="phone-island">
+          <div class="island-camera"></div>
+        </div>
+        <div class="phone-speaker"></div>
+        
+        <!-- Status Bar -->
+        <div class="phone-status-bar">
+          <div class="status-time" id="phone-clock">10:09</div>
+          <div class="status-icons">
+            <i data-lucide="signal" class="status-icon"></i>
+            <i data-lucide="wifi" class="status-icon"></i>
+            <i data-lucide="battery" class="status-icon"></i>
+          </div>
+        </div>
+
+        <!-- App Viewport -->
+        <div class="app-viewport">
+          <!-- Notification Toast Overlay -->
+          <div id="app-notification" class="notification-toast">
+            <div class="notification-icon"><i data-lucide="bell"></i></div>
+            <div class="notification-body">
+              <h4 id="notification-title">System Alert</h4>
+              <p id="notification-desc">Welcome to Medily Interactive.</p>
+            </div>
+          </div>
+
+          <!-- Bottom Sheet Modal overlay -->
+          <div id="bottom-sheet" class="bottom-sheet">
+            <div class="bottom-sheet-backdrop" id="bottom-sheet-backdrop"></div>
+            <div class="bottom-sheet-content">
+              <div class="drag-handle"></div>
+              <button class="sheet-close-btn" id="sheet-close-btn"><i data-lucide="x"></i></button>
+              <div id="sheet-body">
+                <!-- Content injected via JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- APP SCREENS -->
+
+          <!-- Tab 1: HOME -->
+          <div id="view-home" class="app-view active">
+            <!-- Header -->
+            <div class="app-header">
+              <div class="user-greeting">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120" alt="Sarah Profile" class="profile-pic">
+                <div class="greeting-text">
+                  <span class="welcome-label">Welcome back,</span>
+                  <span class="user-name">Sarah!</span>
+                </div>
+              </div>
+              <div class="header-actions">
+                <button class="header-btn" id="notif-btn">
+                  <i data-lucide="bell"></i>
+                  <span class="notif-badge">2</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Health Summary / Interactive Card -->
+            <div class="view-content">
+              <div class="dashboard-banner">
+                <div class="banner-info">
+                  <h3>My Medily Health</h3>
+                  <p class="banner-sub">Daily Schedule & Care</p>
+                </div>
+                <div class="banner-date">
+                  <i data-lucide="calendar"></i>
+                  <span id="banner-today">Oct 26, 2023</span>
+                </div>
+              </div>
+
+              <!-- Quick Action Grid -->
+              <div class="action-grid">
+                <!-- Action: Upload prescription -->
+                <button class="action-card" id="btn-action-upload">
+                  <div class="action-icon-wrapper mint">
+                    <i data-lucide="camera"></i>
+                  </div>
+                  <div class="action-label">Upload Prescription</div>
+                  <span class="action-sub-tag mint">New Rx? Upload Here</span>
+                </button>
+
+                <!-- Action: Refill medicine -->
+                <button class="action-card" id="btn-action-refills">
+                  <div class="action-icon-wrapper blue">
+                    <i data-lucide="pill"></i>
+                  </div>
+                  <div class="action-label">Refill Medicine</div>
+                  <span class="action-sub-tag blue">View Active Rx</span>
+                </button>
+
+                <!-- Action: Chat -->
+                <button class="action-card" id="btn-action-chat">
+                  <div class="action-icon-wrapper green">
+                    <i data-lucide="message-square"></i>
+                  </div>
+                  <div class="action-label">24/7 Pharmacist Chat</div>
+                  <span class="action-sub-tag green">Speak to a Pharmacist</span>
+                </button>
+              </div>
+
+              <!-- Section: Adherence Pill Logger -->
+              <div class="section-header">
+                <h3>Daily Pill Tracker</h3>
+                <span class="adherence-status" id="adherence-status-val">50% Logged</span>
+              </div>
+              <div class="adherence-card">
+                <div class="circular-progress-wrapper">
+                  <svg class="circular-progress" viewBox="0 0 36 36">
+                    <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <path class="circle" id="adherence-circle" stroke-dasharray="50, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  </svg>
+                  <span class="progress-pct" id="adherence-percentage">50%</span>
+                </div>
+                <div class="pill-log-list">
+                  <div class="pill-log-item checked" data-pill-id="lisinopril">
+                    <div class="pill-log-checkbox"><i data-lucide="check"></i></div>
+                    <div class="pill-log-info">
+                      <h5>Lisinopril 10mg</h5>
+                      <p>Taken 8:00 AM (Morning)</p>
+                    </div>
+                  </div>
+                  <div class="pill-log-item" id="pill-log-atorvastatin" data-pill-id="atorvastatin">
+                    <div class="pill-log-checkbox"><i data-lucide="check" class="check-icon"></i></div>
+                    <div class="pill-log-info">
+                      <h5>Atorvastatin 20mg</h5>
+                      <p>Scheduled 9:00 PM (Night)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Section: My Medications -->
+              <div class="section-header">
+                <h3>My Medications</h3>
+                <button class="link-btn" id="view-all-meds-btn">Active</button>
+              </div>
+
+              <div class="medications-stack">
+                <div class="med-card" data-med-id="atorvastatin">
+                  <div class="med-status-indicator active"></div>
+                  <div class="med-icon-box"><i data-lucide="pocket"></i></div>
+                  <div class="med-details">
+                    <h4>Atorvastatin 20mg</h4>
+                    <p class="med-due-date">Due Oct 30 &bull; <span class="refills-left">2 refills left</span></p>
+                  </div>
+                  <i data-lucide="chevron-right" class="med-chevron"></i>
+                </div>
+
+                <div class="med-card" data-med-id="lisinopril">
+                  <div class="med-status-indicator active"></div>
+                  <div class="med-icon-box"><i data-lucide="pocket"></i></div>
+                  <div class="med-details">
+                    <h4>Lisinopril 10mg</h4>
+                    <p class="med-due-date">Due Nov 5 &bull; <span class="refills-left">3 refills left</span></p>
+                  </div>
+                  <i data-lucide="chevron-right" class="med-chevron"></i>
+                </div>
+              </div>
+
+              <!-- Section: Offers & Wellness -->
+              <div class="section-header">
+                <h3>Offers & Wellness</h3>
+                <div class="carousel-nav">
+                  <button class="nav-arrow" id="carousel-prev"><i data-lucide="chevron-left"></i></button>
+                  <button class="nav-arrow" id="carousel-next"><i data-lucide="chevron-right"></i></button>
+                </div>
+              </div>
+
+              <div class="offers-carousel">
+                <div class="carousel-track" id="offers-carousel-track">
+                  <div class="offer-card wellness-card">
+                    <div class="offer-badge">Seasonal</div>
+                    <h4>Flu Shot Season!</h4>
+                    <p>Book your annual vaccination. Free with most insurances.</p>
+                    <button class="offer-action-btn">Book Appointment</button>
+                  </div>
+                  <div class="offer-card vitamins-card">
+                    <div class="offer-badge">15% Off</div>
+                    <h4>Vitamins & Supplements</h4>
+                    <p>Support your daily immune system with verified brands.</p>
+                    <button class="offer-action-btn addToCartBtn" data-item="Immune Multi-Vitamin" data-price="24.99">Add to Cart</button>
+                  </div>
+                  <div class="offer-card care-card">
+                    <div class="offer-badge">New</div>
+                    <h4>Skin & Body Care</h4>
+                    <p>Clinical grade skincare products dermatologically verified.</p>
+                    <button class="offer-action-btn addToCartBtn" data-item="Hydrating Serum" data-price="38.00">Shop Skincare</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: PRESCRIPTIONS / REFILLS -->
+          <div id="view-prescriptions" class="app-view">
+            <div class="app-view-header">
+              <h2>My Prescriptions</h2>
+              <p>Manage refills and track deliveries</p>
+            </div>
+            <div class="view-content">
+              <!-- Upload Action Section inside Tab -->
+              <div class="upload-banner-mini" id="mini-upload-trigger">
+                <div class="banner-mini-left">
+                  <i data-lucide="file-text"></i>
+                  <div>
+                    <h4>Got a New Prescription?</h4>
+                    <p>Submit a photo to fill it immediately.</p>
+                  </div>
+                </div>
+                <button class="btn-mini-upload">Upload</button>
+              </div>
+
+              <!-- Prescription List with refill options -->
+              <div class="prescription-list">
+                <div class="rx-group-title">Active Prescriptions</div>
+                
+                <div class="rx-card" id="rx-atorvastatin">
+                  <div class="rx-header">
+                    <div class="rx-header-left rx-details-trigger" data-med-id="atorvastatin">
+                      <h3>Atorvastatin 20mg</h3>
+                      <p class="rx-meta">Rx #492810 &bull; Daily Cholesterol Management</p>
+                    </div>
+                    <span class="rx-refill-badge">2 Refills Left</span>
+                  </div>
+                  <div class="rx-schedule">
+                    <i data-lucide="clock"></i> Take 1 tablet daily at bedtime.
+                  </div>
+                  <!-- Live refill progress (initially hidden or in "Ready to Refill" state) -->
+                  <div class="refill-status-bar" id="status-atorvastatin">
+                    <div class="status-steps">
+                      <div class="step active"><span class="step-dot"></span><span>Ordered</span></div>
+                      <div class="step"><span class="step-dot"></span><span>Preparing</span></div>
+                      <div class="step"><span class="step-dot"></span><span>Delivering</span></div>
+                    </div>
+                  </div>
+                  <div class="rx-actions" id="actions-atorvastatin">
+                    <button class="btn-refill-submit primary-btn" data-med="Atorvastatin 20mg" data-id="atorvastatin">
+                      <i data-lucide="refresh-cw"></i> Request Fast Refill
+                    </button>
+                  </div>
+                </div>
+
+                <div class="rx-card" id="rx-lisinopril">
+                  <div class="rx-header">
+                    <div class="rx-header-left rx-details-trigger" data-med-id="lisinopril">
+                      <h3>Lisinopril 10mg</h3>
+                      <p class="rx-meta">Rx #583721 &bull; Blood Pressure Regulation</p>
+                    </div>
+                    <span class="rx-refill-badge">3 Refills Left</span>
+                  </div>
+                  <div class="rx-schedule">
+                    <i data-lucide="clock"></i> Take 1 tablet daily in the morning.
+                  </div>
+                  <div class="refill-status-bar" id="status-lisinopril">
+                    <div class="status-steps">
+                      <div class="step active"><span class="step-dot"></span><span>Ordered</span></div>
+                      <div class="step"><span class="step-dot"></span><span>Preparing</span></div>
+                      <div class="step"><span class="step-dot"></span><span>Delivering</span></div>
+                    </div>
+                  </div>
+                  <div class="rx-actions" id="actions-lisinopril">
+                    <button class="btn-refill-submit primary-btn" data-med="Lisinopril 10mg" data-id="lisinopril">
+                      <i data-lucide="refresh-cw"></i> Request Fast Refill
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: SHOP / WELLNESS PRODUCTS -->
+          <div id="view-shop" class="app-view">
+            <div class="app-view-header">
+              <div class="shop-header-row">
+                <h2>Wellness Shop</h2>
+                <div class="cart-trigger-btn" id="shop-cart-btn">
+                  <i data-lucide="shopping-bag"></i>
+                  <span class="cart-badge" id="cart-counter">0</span>
+                </div>
+              </div>
+              <div class="search-bar-wrapper">
+                <i data-lucide="search"></i>
+                <input type="text" placeholder="Search vitamins, wellness..." class="shop-search-input">
+              </div>
+            </div>
+            <div class="view-content">
+              <!-- Filter Tabs -->
+              <div class="shop-filter-tabs">
+                <button class="filter-tab active">All</button>
+                <button class="filter-tab">Vitamins</button>
+                <button class="filter-tab">Supplements</button>
+                <button class="filter-tab">Care</button>
+              </div>
+
+              <!-- Product Grid -->
+              <div class="product-grid">
+                <div class="product-item-card">
+                  <div class="product-image-placeholder mint">
+                    <i data-lucide="shield-check" class="prod-placeholder-icon"></i>
+                  </div>
+                  <div class="product-info">
+                    <h4>Immune Multi-Vitamin</h4>
+                    <span class="product-brand">Medily Health Co.</span>
+                    <div class="product-footer">
+                      <span class="product-price" data-price="24.99">$24.99</span>
+                      <button class="btn-add-to-cart addToCartBtn" data-item="Immune Multi-Vitamin" data-price="24.99"><i data-lucide="plus"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="product-item-card">
+                  <div class="product-image-placeholder blue">
+                    <i data-lucide="droplet" class="prod-placeholder-icon"></i>
+                  </div>
+                  <div class="product-info">
+                    <h4>Hyaluronic Serum</h4>
+                    <span class="product-brand">Bio-Skin Labs</span>
+                    <div class="product-footer">
+                      <span class="product-price" data-price="38.00">$38.00</span>
+                      <button class="btn-add-to-cart addToCartBtn" data-item="Hyaluronic Serum" data-price="38.00"><i data-lucide="plus"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="product-item-card">
+                  <div class="product-image-placeholder green">
+                    <i data-lucide="activity" class="prod-placeholder-icon"></i>
+                  </div>
+                  <div class="product-info">
+                    <h4>Omega-3 Fish Oil</h4>
+                    <span class="product-brand">Naturals Blend</span>
+                    <div class="product-footer">
+                      <span class="product-price" data-price="18.99">$18.99</span>
+                      <button class="btn-add-to-cart addToCartBtn" data-item="Omega-3 Fish Oil" data-price="18.99"><i data-lucide="plus"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="product-item-card">
+                  <div class="product-image-placeholder purple">
+                    <i data-lucide="moon" class="prod-placeholder-icon"></i>
+                  </div>
+                  <div class="product-info">
+                    <h4>Sleep Melatonin</h4>
+                    <span class="product-brand">RestWell Labs</span>
+                    <div class="product-footer">
+                      <span class="product-price" data-price="12.50">$12.50</span>
+                      <button class="btn-add-to-cart addToCartBtn" data-item="Sleep Melatonin" data-price="12.50"><i data-lucide="plus"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: CHAT WITH PHARMACIST -->
+          <div id="view-chat" class="app-view">
+            <div class="chat-header">
+              <div class="chat-agent-info">
+                <div class="agent-avatar-wrapper">
+                  <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=150" alt="Dr. Liam Fletcher, PharmD" class="agent-avatar">
+                  <span class="agent-status-dot online"></span>
+                </div>
+                <div>
+                  <h3>Dr. Liam Fletcher, PharmD</h3>
+                  <p class="agent-role">Licensed Clinical Pharmacist</p>
+                </div>
+              </div>
+              <button class="chat-header-action"><i data-lucide="phone"></i></button>
+            </div>
+            
+            <div class="chat-body" id="chat-messages-container">
+              <!-- Automated initial message -->
+              <div class="chat-timestamp">Today at 10:10 AM</div>
+              <div class="message system-message">
+                <p>You are now connected with Dr. Liam Fletcher. All messages are encrypted and secure.</p>
+              </div>
+              <div class="message agent-message">
+                <div class="message-content">
+                  <p>Hello Sarah, I hope you're doing well today. How can I help you with your prescriptions or medications?</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Action Chips -->
+            <div class="chat-quick-chips">
+              <button class="chat-chip" data-prompt="Check Metformin refill status">Check Metformin status</button>
+              <button class="chat-chip" data-prompt="Common side effects of Lisinopril">Lisinopril Side Effects</button>
+              <button class="chat-chip" data-prompt="Can I change my Atorvastatin dose?">Ask about Dosages</button>
+            </div>
+
+            <div class="chat-input-area">
+              <input type="text" placeholder="Type a message..." id="chat-text-input">
+              <button class="chat-send-btn" id="chat-send-btn"><i data-lucide="send"></i></button>
+            </div>
+          </div>
+
+          <!-- Tab 5: ACCOUNT & HEALTH PROFILE -->
+          <div id="view-account" class="app-view">
+            <div class="app-view-header">
+              <h2>My Health Profile</h2>
+              <p>Account, Insurance, and Settings</p>
+            </div>
+            <div class="view-content">
+              <div class="account-profile-hero">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200" alt="Sarah" class="profile-hero-img">
+                <h3>Sarah Jenkins</h3>
+                <p>Member since Jan 2023</p>
+              </div>
+
+              <!-- Quick Stats row -->
+              <div class="health-stats-row">
+                <div class="stat-box">
+                  <span class="stat-number">2</span>
+                  <span class="stat-label">Active Rx</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-number">98%</span>
+                  <span class="stat-label">Adherence</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-number">4</span>
+                  <span class="stat-label">Orders</span>
+                </div>
+              </div>
+
+              <!-- flippable Insurance Card -->
+              <div class="settings-title">Insurance Card</div>
+              <div class="insurance-card-3d" id="insurance-card">
+                <div class="card-inner">
+                  <!-- Front -->
+                  <div class="card-front">
+                    <div class="ins-front-header">
+                      <div class="ins-logo"><i data-lucide="shield"></i><span>BlueShield Gold</span></div>
+                      <span class="ins-badge">Active</span>
+                    </div>
+                    <div class="ins-member-details">
+                      <div class="ins-val-group">
+                        <span class="ins-lbl">Member</span>
+                        <span class="ins-val">Sarah Jenkins</span>
+                      </div>
+                      <div class="ins-val-group">
+                        <span class="ins-lbl">Member ID</span>
+                        <span class="ins-val">BSG-9827103-09</span>
+                      </div>
+                    </div>
+                    <div class="ins-front-footer">
+                      <span>Gold PPO Plan</span>
+                      <span class="ins-hint-btn"><i data-lucide="rotate-3d" class="rotate-ins-icon"></i> Flip Card</span>
+                    </div>
+                  </div>
+                  <!-- Back -->
+                  <div class="card-back">
+                    <div class="ins-back-header">Pharmacy Benefits Coverage</div>
+                    <div class="ins-back-grid">
+                      <div class="ins-back-row"><span>RxBIN:</span> <span>610014</span></div>
+                      <div class="ins-back-row"><span>RxPCN:</span> <span>MEDILY1</span></div>
+                      <div class="ins-back-row"><span>RxGRP:</span> <span>BCGOLD4</span></div>
+                      <div class="ins-back-row"><span>Co-Pay:</span> <span>$0.00 (Generic)</span></div>
+                    </div>
+                    <div class="ins-back-footer">
+                      <span>Support: 1-800-555-0199</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Settings Lists -->
+              <div class="settings-group">
+                <div class="settings-title">Healthcare Details</div>
+                <div class="settings-item">
+                  <div class="settings-item-left">
+                    <i data-lucide="heart"></i>
+                    <span>Primary Care Physician</span>
+                  </div>
+                  <span class="settings-value">Dr. Angela Reed</span>
+                </div>
+                <div class="settings-item">
+                  <div class="settings-item-left">
+                    <i data-lucide="shield"></i>
+                    <span>Insurance Carrier</span>
+                  </div>
+                  <span class="settings-value">Blue Cross Gold</span>
+                </div>
+              </div>
+
+              <div class="settings-group">
+                <div class="settings-title">App Settings</div>
+                <div class="settings-item">
+                  <div class="settings-item-left">
+                    <i data-lucide="bell"></i>
+                    <span>Medication Reminders</span>
+                  </div>
+                  <label class="switch-toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="settings-item">
+                  <div class="settings-item-left">
+                    <i data-lucide="lock"></i>
+                    <span>Biometric Login</span>
+                  </div>
+                  <label class="switch-toggle">
+                    <input type="checkbox" checked>
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Navigation Bar -->
+          <nav class="app-nav">
+            <button class="nav-tab active" data-tab="home">
+              <i data-lucide="home"></i>
+              <span>Home</span>
+            </button>
+            <button class="nav-tab" data-tab="prescriptions">
+              <i data-lucide="file-text"></i>
+              <span>Prescriptions</span>
+            </button>
+            <button class="nav-tab" data-tab="shop">
+              <i data-lucide="shopping-bag"></i>
+              <span>Shop</span>
+            </button>
+            <button class="nav-tab" data-tab="chat">
+              <i data-lucide="message-square"></i>
+              <span>Chat</span>
+            </button>
+            <button class="nav-tab" data-tab="account">
+              <i data-lucide="user"></i>
+              <span>Account</span>
+            </button>
+          </nav>
+
+          <!-- Home Indicator (iPhone style) -->
+          <div class="phone-home-indicator"></div>
+        </div>
+      </div>
+    </main>
+    
+  </div>
+
+  <script>
+    // Initialize Lucide Icons on initial page load
+    lucide.createIcons();
+  </script>
+  <!-- Interactive Script -->
+  <script src="app.js"></script>
+</body>
+</html>
